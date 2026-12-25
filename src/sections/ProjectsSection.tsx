@@ -25,7 +25,7 @@ export default function ProjectsSection() {
         <span
           className="font-body font-bold text-xs text-text-muted mt-2"
         >
-          (04)
+          ({String(projects.length).padStart(2, '0')})
         </span>
       </div>
 
@@ -43,6 +43,7 @@ export default function ProjectsSection() {
             tags={project.tags}
             type={project.type}
             tools={project.tools}
+            link={(project as any).link}
             details={project.details}
           />
         ))}

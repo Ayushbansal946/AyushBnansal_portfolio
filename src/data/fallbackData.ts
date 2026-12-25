@@ -78,6 +78,27 @@ export const fallbackProjects = [
       'Streamlined the user flow to facilitate quick, last-minute table bookings and direct phone reservations.',
       'Created a fully responsive layout to ensure a seamless and engaging browsing experience across desktop, tablet, and mobile devices.'
     ]
+  },
+  {
+    id: 'project_5',
+    num: '05',
+    title: 'ACADEMIC HEIGHTS',
+    subtitle: 'K-12 School Web Platform',
+    description: 'A modern, interactive web experience for Academic Heights World School (Pitampura, Delhi) featuring a 360° virtual campus tour and interactive 8-pillar USP explorer.',
+    images: [
+      '/projects/project5/ahws-hero.png',
+      '/projects/project5/ahws-features.png',
+      '/projects/project5/ahws-gallery.png',
+    ],
+    tags: ['UI/UX Design', 'React', 'EdTech'],
+    type: 'Responsive Web App',
+    tools: 'Figma, React, Vite, Tailwind CSS',
+    link: 'https://ayushahws-stack.github.io/ahws_WEBSITE-/',
+    details: [
+      'Designed and built a deep navy and golden-amber visual system tailored for K-12 academic trust and clarity.',
+      'Integrated an embedded 360° virtual campus tour, interactive facility flip-cards, and an 8-pillar USP explorer.',
+      'Structured parent video testimonials, daily schedule walkthroughs, and multi-channel admission enquiry flows.'
+    ]
   }
 ];
 

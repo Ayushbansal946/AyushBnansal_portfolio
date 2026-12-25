@@ -24,3 +24,4 @@ Ayush Bansal creates user-centered designs that bridge user needs and business g
 2. **DICE ACADEMY:** EdTech platform UI/UX overhaul improving student engagement, lesson progress clarity, and unified design system.
 3. **FITLIFE:** Health & wellness mobile app focused on daily workout tracking, gamification, and habit retention.
 4. **THE HUNGRY BEAR:** Fine dining website streamlining online reservation systems and culinary branding.
+5. **ACADEMIC HEIGHTS:** K-12 school web platform (https://ayushahws-stack.github.io/ahws_WEBSITE-/) featuring a 360° virtual campus tour, interactive facility cards, and an 8-pillar USP explorer.

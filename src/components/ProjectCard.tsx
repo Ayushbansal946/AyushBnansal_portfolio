@@ -12,6 +12,7 @@ interface ProjectCardProps {
   tags: string[];
   type: string;
   tools: string;
+  link?: string;
   details: string[];
 }
 
@@ -24,6 +25,7 @@ export const ProjectCard = React.memo(function ProjectCard({
   tags,
   type,
   tools,
+  link,
   details
 }: ProjectCardProps) {
   const [isExpanded, setIsExpanded] = useState(false);
@@ -133,6 +135,20 @@ export const ProjectCard = React.memo(function ProjectCard({
                       ))}
                     </ul>
                   </div>
+
+                  {link && (
+                    <div className="mt-8 pl-2">
+                      <a
+                        href={link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-accent text-white font-body text-xs font-bold uppercase tracking-[0.15em] hover:opacity-90 transition-opacity"
+                      >
+                        Visit Live Website ↗
+                      </a>
+                    </div>
+                  )}
 
                 </div>
               </motion.div>
