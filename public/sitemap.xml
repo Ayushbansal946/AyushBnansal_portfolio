@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ayush946portfolio.web.app/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -16,5 +16,11 @@
       <image:title>Ayush Bansal Profile</image:title>
       <image:caption>Ayush Bansal UI/UX Designer photo</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://ayush946portfolio.web.app/resume/Ayush_Bansal_Resume.pdf</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

@@ -1,0 +1,9 @@
+/* TEAM */
+Designer & Developer: Ayush Bansal
+Contact: ayushbansal946@gmail.com
+Location: India
+
+/* SITE */
+Last update: 2026-12-25
+Standards: HTML5, CSS3, TypeScript, React, Tailwind CSS
+Hosting: Google Firebase

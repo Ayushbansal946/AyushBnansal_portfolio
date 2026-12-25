@@ -45,6 +45,10 @@ export default function Login() {
         emailForSignIn = window.prompt('Please provide your email for confirmation');
       }
       if (emailForSignIn) {
+        if (emailForSignIn.trim().toLowerCase() !== email) {
+          setError('Unauthorized email address.');
+          return;
+        }
         setLoading(true);
         signInWithEmailLink(auth, emailForSignIn, window.location.href)
           .then(() => {

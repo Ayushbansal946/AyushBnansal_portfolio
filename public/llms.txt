@@ -4,6 +4,7 @@
 
 ## Contact & Links
 - **Portfolio:** https://ayush946portfolio.web.app/
+- **Resume (PDF):** https://ayush946portfolio.web.app/resume/Ayush_Bansal_Resume.pdf
 - **Email:** ayushbansal946@gmail.com
 - **Phone / WhatsApp:** +91 7500039393
 - **LinkedIn:** https://linkedin.com/in/ayush946
@@ -15,8 +16,8 @@ Ayush Bansal creates user-centered designs that bridge user needs and business g
 
 ## Core Skills & Tools
 - **Design:** User Experience (UX), User Interface (UI), Wireframing, Rapid Prototyping, Design Systems, User Journeys, Usability Testing
-- **Tools:** Figma, Adobe Illustrator, After Effects, Miro, Webflow
-- **Technical Knowledge:** React, Tailwind CSS, HTML5, CSS3, Modern Web Performance
+- **Tools:** Figma, Adobe Creative Cloud, Canva, Miro, Webflow
+- **Technical & AI:** React, TypeScript, Tailwind CSS, HTML5, CSS3, Firebase, Generative AI Workflows
 
 ## Featured Works
 1. **FOUNDRY:** Premium mobile app UI for men's accessories with rich product showcasing and seamless checkout flows.
